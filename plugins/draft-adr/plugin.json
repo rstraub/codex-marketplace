@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "draft-adr",
+  "version": "0.1.0",
+  "description": "Draft a numbered architecture decision record outline from a topic.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Draft ADR",
+        "shortDescription": "Draft a numbered ADR outline.",
+        "category": "Productivity"
+      }
+    }
+  }
+}
