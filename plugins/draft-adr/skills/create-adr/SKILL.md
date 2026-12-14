@@ -1,5 +1,5 @@
 ---
-name: draft-adr
+name: create-adr
 description: Create the next numbered architecture decision record (ADR) outline from a high-level topic, with prompts for the author to complete.
 ---
 
